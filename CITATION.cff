@@ -23,7 +23,7 @@ url: "https://mbzuai-oryx.github.io/LoopedWSP/"
 repository-code: "https://github.com/mbzuai-oryx/LoopedWSP"
 license: MIT
 preferred-citation:
-  type: blog
+  type: article
   title: "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
   authors:
     - family-names: Elsayed
@@ -41,7 +41,8 @@ preferred-citation:
     - family-names: Khan
       given-names: Salman
       affiliation: MBZUAI
-    - name: "Claude Opus 5.5"
+  journal: "arXiv preprint arXiv:2612.41432"
   year: 2026
-  month: 11
-  url: "https://mbzuai-oryx.github.io/LoopedWSP/"
+  month: 12
+  doi: "10.48550/arXiv.2612.41432"
+  url: "https://arxiv.org/abs/2612.41432"
